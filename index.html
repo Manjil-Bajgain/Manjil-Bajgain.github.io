@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Manjil Bajgain | Security Researcher, Bug Bounty Hunter &amp; API Security</title>
+  <meta name="title" content="Manjil Bajgain | Security Researcher, Bug Bounty Hunter &amp; API Security" />
+  <meta name="description" content="Portfolio of Manjil Bajgain — Security Researcher, Bug Bounty Hunter, and 7th Semester BSc. CSIT student at Tribhuvan University, Nepal. Specializing in Application Security, API Security, IDOR/BOLA, SIEM (Wazuh), and SOAR automation." />
+  <meta name="keywords" content="Manjil Bajgain, Security Researcher, Bug Bounty Hunter, API Security, Cybersecurity Nepal, BSc CSIT TU, Wazuh SIEM, SOAR LimaCharlie Tines, GraphQL Security, WebSocket Security, Responsible Disclosure, NASA Recognition" />
+  <meta name="author" content="Manjil Bajgain" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#070a0d" />
+  <link rel="canonical" href="https://manjil-bajgain.github.io/" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://manjil-bajgain.github.io/" />
+  <meta property="og:title" content="Manjil Bajgain | Breaking Assumptions. Strengthening Security." />
+  <meta property="og:description" content="Security Researcher focused on application security, API vulnerabilities, SIEM/SOAR automation, and discovering weaknesses hidden beneath complex systems." />
+  <meta property="og:image" content="https://manjil-bajgain.github.io/assets/og-preview.jpg" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://manjil-bajgain.github.io/" />
+  <meta name="twitter:title" content="Manjil Bajgain | Security Researcher &amp; API Security" />
+  <meta name="twitter:description" content="Breaking Assumptions. Strengthening Security. AppSec, API Security, Bug Bounty Research &amp; Blue Team Automation." />
+  <meta name="twitter:image" content="https://manjil-bajgain.github.io/assets/og-preview.jpg" />
+  <meta name="twitter:creator" content="@ManjilBajgain18" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- JSON-LD Structured Data (SEO Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manjil Bajgain",
+    "url": "https://manjil-bajgain.github.io/",
+    "image": "https://manjil-bajgain.github.io/assets/profile.jpg",
+    "jobTitle": "Security Researcher & API Security Researcher",
+    "description": "Cybersecurity researcher and 7th semester BSc. CSIT student at Tribhuvan University focusing on Application Security, API Security, IDOR/BOLA, SIEM, and SOAR automation.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kathmandu",
+      "addressCountry": "NP"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Texas International College, Tribhuvan University"
+    },
+    "email": "mailto:manjilbajgain19@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/manjil-bajgain-522138325/",
+      "https://github.com/Manjil-Bajgain",
+      "https://x.com/ManjilBajgain18",
+      "https://www.instagram.com/manjilbajgain10/",
+      "https://www.facebook.com/manjil.bajgain.5/"
+    ],
+    "knowsAbout": [
+      "Application Security",
+      "API Security",
+      "IDOR / BOLA",
+      "GraphQL Security",
+      "WebSocket Security",
+      "Wazuh SIEM",
+      "SOAR Automation",
+      "Responsible Disclosure"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Subtle Animated Network Canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Manjil Bajgain Home">
+        <span class="logo-bracket">[</span>manjil<span class="accent">.sec</span><span class="logo-bracket">]</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Available for Security Research &amp; Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Breaking Assumptions.<br />
+            <span class="gradient-text">Strengthening Security.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Security Researcher focused on application security, API vulnerabilities, and discovering the weaknesses hidden beneath complex systems.
+          </p>
+
+          <div class="hero-meta mono">
+            <span><i class="fa-solid fa-user-shield accent"></i> Manjil Bajgain</span>
+            <span><i class="fa-solid fa-location-dot accent"></i> Kathmandu, Nepal</span>
+            <span><i class="fa-solid fa-graduation-cap accent"></i> BSc. CSIT · 7th Sem (TU)</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#research" class="btn btn-primary">
+              <i class="fa-solid fa-flask"></i> Explore My Research
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <i class="fa-solid fa-code-branch"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fa-solid fa-terminal"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Manjil-Bajgain" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/manjil-bajgain-522138325/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://x.com/ManjilBajgain18" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/manjilbajgain10/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/manjil.bajgain.5/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Profile Card + Interactive Terminal -->
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <!-- UPLOAD YOUR PHOTO TO: assets/profile.jpg -->
+            <img
+              src="assets/profile.jpg"
+              alt="Manjil Bajgain — Security Researcher"
+              class="profile-img"
+              loading="eager"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="profile-fallback mono" style="display: none;">
+              <i class="fa-solid fa-user-secret"></i>
+              <span>assets/profile.jpg</span>
+              <small>Upload your photo here</small>
+            </div>
+            <div class="profile-badge mono">
+              <span class="accent">$</span> whoami → security_researcher
+            </div>
+          </div>
+
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title mono">manjil@kali:~/research</span>
+            </div>
+            <div class="terminal-body mono" id="terminal-body">
+              <p><span class="prompt">$</span> cat focus.txt</p>
+              <p class="output">AppSec · API Security · IDOR/BOLA · GraphQL · WebSockets · SIEM/SOAR</p>
+              <p><span class="prompt">$</span> cat recognition.log</p>
+              <p class="output"><span class="accent">[OK]</span> NASA — Letter of Recognition (Web Security Research)</p>
+              <p class="output"><span class="accent">[OK]</span> GovTech Singapore — Security Research Recognition</p>
+              <p><span class="prompt">$</span> <span id="typed-cmd"></span><span class="cursor">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 01. about_me</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-desc">Bridging offensive security research with defensive SOC engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I am a cybersecurity enthusiast and security researcher interested in understanding application architecture, identifying security weaknesses, and investigating vulnerabilities across modern web applications, APIs, and cloud-based systems.
+            </p>
+            <p>
+              My research interests include <strong>authentication and authorization weaknesses</strong>, <strong>IDOR/BOLA</strong>, <strong>business logic vulnerabilities</strong>, <strong>WebSocket security</strong>, <strong>GraphQL security</strong>, privilege escalation, cloud application security, and vulnerability root-cause analysis.
+            </p>
+            <p>
+              Alongside offensive research, I build hands-on blue-team automation pipelines using <strong>Wazuh SIEM</strong>, <strong>LimaCharlie EDR</strong>, and <strong>Tines SOAR</strong>—focusing on log monitoring, threat detection, and reproducible incident response. My approach emphasizes curiosity, technical depth, responsible disclosure, and continuous learning.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <span class="highlight-num mono accent">7th</span>
+                <span class="highlight-label">Semester BSc. CSIT<br />Tribhuvan University</span>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-num mono accent">2021–Now</span>
+                <span class="highlight-label">Asst. Network &amp; SysAdmin<br />Experience</span>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-num mono accent">2+</span>
+                <span class="highlight-label">Formal Security<br />Recognitions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-sidebar reveal">
+            <div class="card recognition-card">
+              <h3 class="card-subtitle"><i class="fa-solid fa-award accent"></i> Security Recognition</h3>
+              <ul class="recognition-list">
+                <li>
+                  <strong>NASA</strong>
+                  <span>Letter of Recognition — Web Security Research. Recognized for identifying and responsibly reporting a security vulnerability in a NASA website.</span>
+                </li>
+                <li>
+                  <strong>GovTech Singapore</strong>
+                  <span>Government Technology Agency of Singapore — Recognized for responsible security research involving a GovTech domain.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card info-list-card">
+              <h3 class="card-subtitle"><i class="fa-solid fa-language accent"></i> Languages</h3>
+              <div class="chip-group">
+                <span class="chip">English</span>
+                <span class="chip">Nepali</span>
+                <span class="chip">Hindi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 02. technical_arsenal</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-desc">Offensive research capabilities, SOC/SIEM operations, and engineering stack.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Offensive &amp; API Security</h3>
+            <div class="tag-list">
+              <span>Web Application Security</span>
+              <span>API Security</span>
+              <span>Auth &amp; AuthZ Testing</span>
+              <span>IDOR / BOLA</span>
+              <span>Business Logic Testing</span>
+              <span>WebSocket Security</span>
+              <span>GraphQL Security</span>
+              <span>Vulnerability Analysis</span>
+              <span>Responsible Disclosure</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-radar"></i></div>
+            <h3>SIEM, SOC &amp; Defense</h3>
+            <div class="tag-list">
+              <span>Wazuh SIEM</span>
+              <span>LimaCharlie EDR</span>
+              <span>Tines SOAR</span>
+              <span>Log Analysis</span>
+              <span>Alert Investigation</span>
+              <span>Threat Detection</span>
+              <span>Incident Response</span>
+              <span>Security Hardening</span>
+              <span>Least-Privilege Access</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3>Security Tools</h3>
+            <div class="tag-list">
+              <span>Kali Linux</span>
+              <span>Burp Suite</span>
+              <span>Burp Suite MCP</span>
+              <span>Wireshark</span>
+              <span>Nmap</span>
+              <span>cURL</span>
+              <span>Git / GitHub</span>
+              <span>Chrome / Firefox DevTools</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Code &amp; Research Tech</h3>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>Bash Scripting</span>
+              <span>Node.js</span>
+              <span>.NET</span>
+              <span>SQL / SQL Server</span>
+              <span>Microsoft Azure Functions</span>
+              <span>REST APIs</span>
+              <span>GraphQL / WebSockets</span>
+              <span>HTTP/HTTPS &amp; JSON</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 03. projects</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">Hands-on engineering across SIEM/SOAR automation, Python security tooling, and systems.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="blue-team">SIEM &amp; SOAR</button>
+          <button class="filter-btn" data-filter="automation">Python &amp; Labs</button>
+          <button class="filter-btn" data-filter="systems">Embedded</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="blue-team">
+            <div class="project-top">
+              <span class="project-badge mono">SIEM / Blue Team · 2025</span>
+              <i class="fa-solid fa-server accent"></i>
+            </div>
+            <h3>Wazuh SIEM Home Lab</h3>
+            <p>
+              Configured Wazuh SIEM on Kali Linux for centralized log analysis, file integrity monitoring (FIM), and intrusion detection with real-time security alerting.
+            </p>
+            <div class="tag-list compact">
+              <span>Wazuh</span>
+              <span>Kali Linux</span>
+              <span>FIM</span>
+              <span>IDS</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="blue-team">
+            <div class="project-top">
+              <span class="project-badge mono">SOAR / EDR · 2025</span>
+              <i class="fa-solid fa-bolt accent"></i>
+            </div>
+            <h3>SOAR-EDR Automation Pipeline</h3>
+            <p>
+              Designed an automated pipeline using LimaCharlie EDR and Tines to detect credential-dumping tools (LaZagne) on Windows endpoints, triggering real-time Slack and email incident response alerts.
+            </p>
+            <div class="tag-list compact">
+              <span>LimaCharlie</span>
+              <span>Tines</span>
+              <span>Slack</span>
+              <span>LaZagne</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="automation">
+            <div class="project-top">
+              <span class="project-badge mono">Documentation · 2025</span>
+              <i class="fa-solid fa-book-skull accent"></i>
+            </div>
+            <h3>Cybersecurity Portfolio Labs</h3>
+            <p>
+              Compiled structured hands-on labs covering Linux permissions, vulnerability assessment, SIEM analysis, log monitoring, incident response workflows, and Python auditing scripts.
+            </p>
+            <div class="tag-list compact">
+              <span>Linux</span>
+              <span>Auditing</span>
+              <span>SIEM</span>
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="automation">
+            <div class="project-top">
+              <span class="project-badge mono">Python Tooling · 2025</span>
+              <i class="fa-solid fa-key accent"></i>
+            </div>
+            <h3>Credential Strength Tester</h3>
+            <p>
+              Automated password evaluation script using Python (<code>itertools</code>, <code>hashlib</code>, <code>os</code>, <code>time</code>) with wordlist iteration and hash comparison.
+            </p>
+            <div class="tag-list compact">
+              <span>Python</span>
+              <span>hashlib</span>
+              <span>Automation</span>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="systems">
+            <div class="project-top">
+              <span class="project-badge mono">Robotics · 2025</span>
+              <i class="fa-solid fa-robot accent"></i>
+            </div>
+            <h3>Autonomous Fire Fighting Robot</h3>
+            <p>
+              Engineered an autonomous embedded system capable of real-time fire detection and automated extinguishing using sensor arrays and microcontroller logic.
+            </p>
+            <div class="tag-list compact">
+              <span>Embedded Systems</span>
+              <span>Sensors</span>
+              <span>Microcontroller</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RESEARCH & METHODOLOGY SECTION -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 04. security_research</span>
+          <h2 class="section-title">Research &amp; Methodology</h2>
+          <p class="section-desc">
+            Active research activities conducted strictly within authorized scopes with responsible disclosure.
+          </p>
+        </div>
+
+        <!-- Methodology Pipeline -->
+        <div class="methodology-wrap card reveal">
+          <h3 class="card-subtitle mono"><span class="accent">&gt;_</span> Research Pipeline</h3>
+          <div class="pipeline">
+            <span class="step">01. Research</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step">02. Extract</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step">03. Map</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step">04. Hypothesize</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step">05. Test</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step">06. Validate</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step">07. Iterate</span>
+            <i class="fa-solid fa-arrow-right"></i>
+            <span class="step active-step">08. Report</span>
+          </div>
+        </div>
+
+        <!-- Research Cards -->
+        <div class="research-grid">
+          <div class="card research-card reveal">
+            <span class="mono accent small">RESEARCH_01</span>
+            <h3>NASA ADAPT</h3>
+            <p>Application security and file-upload authorization research focusing on access boundaries, trust validation, and cloud workflow behavior.</p>
+          </div>
+          <div class="card research-card reveal">
+            <span class="mono accent small">RESEARCH_02</span>
+            <h3>GraphQL WebSocket Security</h3>
+            <p>API communication and privacy research analyzing subscription authorization, real-time state exposure, and protocol-level edge cases.</p>
+          </div>
+          <div class="card research-card reveal">
+            <span class="mono accent small">RESEARCH_03</span>
+            <h3>NASA CSDAP STAC Umbra</h3>
+            <p>Cloud application security research examining modern API architectures, metadata endpoints, and federated service interactions.</p>
+          </div>
+        </div>
+
+        <p class="research-note mono reveal">
+          <i class="fa-solid fa-circle-info accent"></i> Note: Listed projects represent ongoing research activities and architectural analysis, not claims of unverified CVEs or awarded bounties.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS & EDUCATION -->
+    <section id="certifications" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 05. credentials</span>
+          <h2 class="section-title">Certifications &amp; Education</h2>
+        </div>
+
+        <div class="dual-grid">
+          <div class="card reveal">
+            <h3 class="card-subtitle"><i class="fa-solid fa-certificate accent"></i> Certifications &amp; Training</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Cybersecurity Professional Certificate</strong>
+                <span>Coursera — SIEM, SOC, Incident Response, Threats &amp; Vulnerabilities</span>
+              </li>
+              <li>
+                <strong>Python Programming</strong>
+                <span>Coursera — Automation &amp; Scripting</span>
+              </li>
+              <li>
+                <strong>Kali Linux Exploration &amp; System Security Practice</strong>
+                <span>Linux Administration &amp; Security Tooling</span>
+              </li>
+              <li>
+                <strong>CCNA &amp; CEH Fundamentals</strong>
+                <span>Core networking &amp; ethical hacking knowledge (credential status in progress / to be confirmed)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="card-subtitle"><i class="fa-solid fa-graduation-cap accent"></i> Education</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>BSc. CSIT — 7th Semester</strong>
+                <span>Texas International College, Tribhuvan University · Kathmandu (2023 – Present)</span>
+              </li>
+              <li>
+                <strong>+2 Science (NEB)</strong>
+                <span>Xavier International College · Kathmandu (Passed: 2023)</span>
+              </li>
+            </ul>
+            <div class="coursework">
+              <span class="mono small muted">Relevant Coursework:</span>
+              <div class="tag-list compact">
+                <span>Network Security</span>
+                <span>Operating Systems</span>
+                <span>DBMS</span>
+                <span>OOPS</span>
+                <span>Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EXPERIENCE SECTION -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 06. experience</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item card">
+            <div class="timeline-meta mono accent">2021 – Present</div>
+            <h3>Assistant Network and System Administrator</h3>
+            <p class="timeline-org">Texas College of Management &amp; IT · Kathmandu, Nepal</p>
+            <p>
+              Hands-on responsibility across network administration, Linux environments, system management, troubleshooting, and day-to-day IT infrastructure operations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section alt-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">// 07. contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-desc">Open to security research collaborations, responsible disclosure discussions, and Cybersecurity / SOC Analyst opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <h3 class="card-subtitle"><i class="fa-solid fa-envelope accent"></i> Direct Channels</h3>
+            <div class="contact-links">
+              <a href="mailto:manjilbajgain19@gmail.com" class="contact-row">
+                <i class="fa-solid fa-at"></i>
+                <div>
+                  <strong>Email</strong>
+                  <span>manjilbajgain19@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+9779865514453" class="contact-row">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+977-9865514453</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/manjil-bajgain-522138325/" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>manjil-bajgain-522138325</span>
+                </div>
+              </a>
+              <a href="https://github.com/Manjil-Bajgain" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <i class="fa-brands fa-github"></i>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/Manjil-Bajgain</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="card contact-card reveal">
+            <h3 class="card-subtitle"><i class="fa-solid fa-share-nodes accent"></i> Social &amp; CV</h3>
+            <p class="muted">Connect with me across platforms or download a copy of my latest resume.</p>
+            <div class="social-grid">
+              <a href="https://x.com/ManjilBajgain18" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-x-twitter"></i> Twitter / X</a>
+              <a href="https://www.instagram.com/manjilbajgain10/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-instagram"></i> Instagram</a>
+              <a href="https://www.facebook.com/manjil.bajgain.5/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+              <a href="assets/Manjil_Bajgain_CV.pdf" download class="btn btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <p>&copy; <span id="year">2026</span> Manjil Bajgain · Built with pure HTML, CSS &amp; JS.</p>
+      <p class="muted">Hosted on GitHub Pages · Responsible Disclosure Advocate</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
