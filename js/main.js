@@ -66,7 +66,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // 6. Terminal Typing Loop
   const commands = [
     "python3 audit_api.py --scope authorized",
-    "wazuh-control status | grep running",
     "curl -sI https://target/api/v1/graphql",
     "echo 'Breaking Assumptions. Strengthening Security.'"
   ];
